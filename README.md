@@ -2,7 +2,6 @@
 
 An interactive Power BI dashboard comparing UK inflation (CPI) with the Bank of England's Bank Rate, from January 2000 to December 2026.
 
-![Dashboard page](images/dashboard.png)
 
 ## Key findings
 
@@ -10,7 +9,6 @@ An interactive Power BI dashboard comparing UK inflation (CPI) with the Bank of 
 - **63 of 71 months:** Inflation was above the 2% target in 63 of the 71 months from January 2021 to November 2026.
 - **+1.0 percentage point:** Inflation rose from 2.6% in June 2026 to 3.6% by October. Bank Rate then rose from 3.75% to 4% in November.
 
-![Findings page](images/findings.png)
 
 ## Data
 
